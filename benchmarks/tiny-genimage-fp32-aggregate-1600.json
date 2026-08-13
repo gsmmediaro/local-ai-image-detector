@@ -1,0 +1,76 @@
+{
+  "dataset": "TheKernel01/Tiny-GenImage validation, deterministic balanced samples across all 4 shards",
+  "component_dataset_sha256": [
+    "9f9d4803045f2bcd4815f4381fef65b80d923d75104775c3435e452c85460558",
+    "24d0169086b7398327383a4c2075d551fc663452602f73b3410483529a1d3bbb",
+    "d2a637c2d1cf5aa4d576fedf27cf34a461a764cd5e3fe291214f02ee61011e69",
+    "e8efe734ebe1757d4995a763688ca91c5a2752edfea7f381708220d4c28b7ae2"
+  ],
+  "model": "public/models/sentry-convnext-small.onnx",
+  "model_sha256": "f368050f9ff804b59ab6610ba5c30393054f32a9b407f0e505089022fbee48b4",
+  "n": 1600,
+  "n_real": 800,
+  "n_fake": 800,
+  "threshold": 0.65,
+  "calibration_offset": 10.02739302028289,
+  "calibration_provenance": "Operating point derived from the separately published ai-image-detector Sentry Tiny-GenImage calibration report (commit/revision not immutable upstream); the 1,600 samples here are evaluation-only and are not used to refit it.",
+  "balanced_accuracy": 0.808125,
+  "sensitivity": 0.80625,
+  "specificity": 0.81,
+  "confusion": {
+    "tp": 645,
+    "tn": 648,
+    "fp": 152,
+    "fn": 155
+  },
+  "per_generator": {
+    "Real": {
+      "n": 800,
+      "correct": 648,
+      "accuracy": 0.81
+    },
+    "ADM": {
+      "n": 148,
+      "correct": 89,
+      "accuracy": 0.6013513513513513
+    },
+    "VQDM": {
+      "n": 120,
+      "correct": 64,
+      "accuracy": 0.5333333333333333
+    },
+    "GLIDE": {
+      "n": 92,
+      "correct": 85,
+      "accuracy": 0.9239130434782609
+    },
+    "Midjourney": {
+      "n": 112,
+      "correct": 93,
+      "accuracy": 0.8303571428571429
+    },
+    "BigGAN": {
+      "n": 132,
+      "correct": 125,
+      "accuracy": 0.946969696969697
+    },
+    "SD15": {
+      "n": 112,
+      "correct": 108,
+      "accuracy": 0.9642857142857143
+    },
+    "Wukong": {
+      "n": 84,
+      "correct": 81,
+      "accuracy": 0.9642857142857143
+    }
+  },
+  "component_reports": [
+    "benchmarks/tiny-genimage-fp32-shard0-400.json",
+    "benchmarks/tiny-genimage-fp32-shard1-400.json",
+    "benchmarks/tiny-genimage-fp32-shard2-400.json",
+    "benchmarks/tiny-genimage-fp32-shard3-400.json"
+  ],
+  "method": "Each hashed shard selects 200 real + 200 fake using Python random.Random seed 20260813; the deployed FP32 graph is evaluated at the fixed 0.65 rule.",
+  "limitations": "Public Tiny-GenImage evidence only; not the private bounty benchmark. Browser runtime parity is validated separately by npm run smoke:extension."
+}

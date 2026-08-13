@@ -1,0 +1,2872 @@
+{
+  "dataset": "TheKernel01/Tiny-GenImage:data/validation-00002-of-00004.parquet",
+  "model": "public/models/sentry-convnext-small.onnx",
+  "n": 400,
+  "n_real": 200,
+  "n_fake": 200,
+  "threshold": 0.65,
+  "calibration_offset": 10.02739302028289,
+  "balanced_accuracy": 0.815,
+  "sensitivity": 0.805,
+  "specificity": 0.825,
+  "confusion": {
+    "tp": 161,
+    "tn": 165,
+    "fp": 35,
+    "fn": 39
+  },
+  "seconds": 100.74058809992857,
+  "images_per_second": 3.9705942514771126,
+  "per_generator": {
+    "Real": {
+      "n": 200,
+      "correct": 165,
+      "accuracy": 0.825
+    },
+    "ADM": {
+      "n": 37,
+      "correct": 20,
+      "accuracy": 0.5405405405405406
+    },
+    "VQDM": {
+      "n": 30,
+      "correct": 17,
+      "accuracy": 0.5666666666666667
+    },
+    "GLIDE": {
+      "n": 23,
+      "correct": 20,
+      "accuracy": 0.8695652173913043
+    },
+    "Midjourney": {
+      "n": 28,
+      "correct": 26,
+      "accuracy": 0.9285714285714286
+    },
+    "BigGAN": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697
+    },
+    "SD15": {
+      "n": 28,
+      "correct": 26,
+      "accuracy": 0.9285714285714286
+    },
+    "Wukong": {
+      "n": 21,
+      "correct": 20,
+      "accuracy": 0.9523809523809523
+    }
+  },
+  "predictions": [
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.6563828587532043,
+      "operating_point_score": 0.999976875833385
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.012233022076543e-06,
+      "operating_point_score": 0.16945064564155704
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.0024930418003350496,
+      "operating_point_score": 0.9826325497686236
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.06620906293392181,
+      "operating_point_score": 0.9993773840046208
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00015173296560533345,
+      "operating_point_score": 0.7745452095046269
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.894115086997772e-08,
+      "operating_point_score": 0.00042860935467029567
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.315517815849489e-08,
+      "operating_point_score": 0.0007500098887763086
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999904632568359,
+      "operating_point_score": 0.9999999995787279
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00017098475655075163,
+      "operating_point_score": 0.7947221078853749
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 7.414747233269736e-05,
+      "operating_point_score": 0.626682926537631
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.785752131894697e-06,
+      "operating_point_score": 0.14984537210779025
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.019985010847449303,
+      "operating_point_score": 0.9978385402766196
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.00021282199304550886,
+      "operating_point_score": 0.8281470277857681
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.3495785892009735,
+      "operating_point_score": 0.9999178187287887
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.607470825452765e-07,
+      "operating_point_score": 0.012535173739461626
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.785675585269928,
+      "operating_point_score": 0.9999879501483854
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.00046433121315203607,
+      "operating_point_score": 0.9131680289641244
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.8077505826950073,
+      "operating_point_score": 0.9999894866353078
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.001214791787788272,
+      "operating_point_score": 0.9649542373342583
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.8239499013361637e-06,
+      "operating_point_score": 0.039653639051221365
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.999997615814209,
+      "operating_point_score": 0.9999999998946827
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.999998927116394,
+      "operating_point_score": 0.9999999999526072
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 5.7344816013937816e-05,
+      "operating_point_score": 0.5648875683908372
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.07972672581672668,
+      "operating_point_score": 0.9994903758022762
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.085152495112652e-08,
+      "operating_point_score": 0.00047181781113511147
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.588478633304476e-07,
+      "operating_point_score": 0.021245423067918483
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.9999978542327881,
+      "operating_point_score": 0.9999999999052145
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.00031350640347227454,
+      "operating_point_score": 0.8765346627245462
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.586810493061421e-08,
+      "operating_point_score": 0.0008113297568038393
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.7997804880142212,
+      "operating_point_score": 0.9999889416753772
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.5565162193051947e-07,
+      "operating_point_score": 0.007987001527023854
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9679698944091797,
+      "operating_point_score": 0.9999985383128507
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999923706054688,
+      "operating_point_score": 0.9999999996629829
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.092490175049534e-08,
+      "operating_point_score": 0.0006995936559466292
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.8081879577257496e-07,
+      "operating_point_score": 0.006317068426824757
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 8.832082585286116e-07,
+      "operating_point_score": 0.019602309457063854
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9488872289657593,
+      "operating_point_score": 0.9999976205732757
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 1.7791204300010577e-05,
+      "operating_point_score": 0.28712354200983986
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.438040145440027e-08,
+      "operating_point_score": 0.0014553339515772689
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.342564458667766e-07,
+      "operating_point_score": 0.016350458553327233
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.6423741625621915e-05,
+      "operating_point_score": 0.5609033124767259
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.7213315367698669,
+      "operating_point_score": 0.999982935088721
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.3786545117209243e-08,
+      "operating_point_score": 0.0007642812513064244
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.4528063729812857e-05,
+      "operating_point_score": 0.24749434077381213
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 8.729013245556416e-08,
+      "operating_point_score": 0.0019721924368037765
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "BigGAN",
+      "raw_fake_probability": 4.744733814732172e-06,
+      "operating_point_score": 0.09699422916862786
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.8981300914665553e-08,
+      "operating_point_score": 0.0006556536831613757
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.7889086604118347,
+      "operating_point_score": 0.9999881805544968
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.9905970692634583,
+      "operating_point_score": 0.9999995807002924
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.1413000720494892e-05,
+      "operating_point_score": 0.2053227371323653
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.9920240640640259,
+      "operating_point_score": 0.999999644845077
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.8739922046661377,
+      "operating_point_score": 0.9999936313756711
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0021585554350167513,
+      "operating_point_score": 0.979988580778802
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9999996423721313,
+      "operating_point_score": 0.9999999999842024
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.007250538561493158,
+      "operating_point_score": 0.9939881361341977
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.1110742889286485e-05,
+      "operating_point_score": 0.2009778509337603
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.002762641292065382,
+      "operating_point_score": 0.9843049660072374
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.7385971204930684e-06,
+      "operating_point_score": 0.037868290142626826
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.7090523602169014e-08,
+      "operating_point_score": 0.0006129042106019629
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.5195746527751908e-07,
+      "operating_point_score": 0.0034282472512548413
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.3673870569164137e-07,
+      "operating_point_score": 0.003085962838139739
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.00658146757632494,
+      "operating_point_score": 0.9933765848996831
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.959006218996365e-06,
+      "operating_point_score": 0.10093240212404962
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.528696409688564e-07,
+      "operating_point_score": 0.021115759044228903
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9993114471435547,
+      "operating_point_score": 0.9999999695634829
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.1759535324436e-08,
+      "operating_point_score": 0.001170370225823659
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999803304672241,
+      "operating_point_score": 0.9999999991311173
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.999994158744812,
+      "operating_point_score": 0.9999999997419717
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.1808687448501587,
+      "operating_point_score": 0.9997999854257426
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.9852999448776245,
+      "operating_point_score": 0.9999993409645715
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.9999992847442627,
+      "operating_point_score": 0.9999999999684048
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.3347480393454134e-08,
+      "operating_point_score": 0.0005282652009297369
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.000920266262255609,
+      "operating_point_score": 0.9542383114439769
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.2324663834515377e-07,
+      "operating_point_score": 0.007264557096279334
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.001517748343758285,
+      "operating_point_score": 0.9717604137916847
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 8.613635031906597e-07,
+      "operating_point_score": 0.019126750277206964
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00017619506979826838,
+      "operating_point_score": 0.7995766315067114
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.011487988755106926,
+      "operating_point_score": 0.9962134048564262
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.9498851600019407e-07,
+      "operating_point_score": 0.004394786053004479
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.08046910166740417,
+      "operating_point_score": 0.9994954821307633
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.9999473094940186,
+      "operating_point_score": 0.9999999976723708
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.6309422196391097e-08,
+      "operating_point_score": 0.0005952428544260664
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9248562455177307,
+      "operating_point_score": 0.9999964109819591
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.2487482712895144e-06,
+      "operating_point_score": 0.06850752527577512
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.9991864562034607,
+      "operating_point_score": 0.9999999640339348
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.9999983310699463,
+      "operating_point_score": 0.9999999999262779
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.628364098062775e-08,
+      "operating_point_score": 0.0008207213898416778
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.853680467131198e-07,
+      "operating_point_score": 0.02182021585918258
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.4274452787030896e-07,
+      "operating_point_score": 0.007699373724595856
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.988954520333209e-06,
+      "operating_point_score": 0.06337634422206412
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.212921554535569e-07,
+      "operating_point_score": 0.020430292128050583
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.972660481929779,
+      "operating_point_score": 0.9999987583831793
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.518124623904441e-08,
+      "operating_point_score": 0.0012476443429380404
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.725849661075699e-08,
+      "operating_point_score": 0.0012945500392328264
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0001208628891617991,
+      "operating_point_score": 0.7323660146368733
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "GLIDE",
+      "raw_fake_probability": 5.962833711237181e-06,
+      "operating_point_score": 0.11893379762764911
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999998807907104,
+      "operating_point_score": 0.9999999999947342
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9999994039535522,
+      "operating_point_score": 0.9999999999736706
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.19685591757297516,
+      "operating_point_score": 0.9998198122462876
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.13508141040802002,
+      "operating_point_score": 0.9997172416943576
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.4522218407364562e-05,
+      "operating_point_score": 0.2474193987639163
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9999990463256836,
+      "operating_point_score": 0.9999999999578733
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.933521568775177,
+      "operating_point_score": 0.9999968543269407
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.25077417492866516,
+      "operating_point_score": 0.9998680433869085
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.8384782671928406,
+      "operating_point_score": 0.9999914906967228
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.0003278270596638322,
+      "operating_point_score": 0.8812893049413862
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.934071958065033,
+      "operating_point_score": 0.9999968822087599
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 2.8771869438060094e-06,
+      "operating_point_score": 0.06115139283252135
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9966121315956116,
+      "operating_point_score": 0.9999998498384158
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.851621575127865e-08,
+      "operating_point_score": 0.0017743103780742144
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 1.1727338460332248e-06,
+      "operating_point_score": 0.025861988568915292
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999991655349731,
+      "operating_point_score": 0.999999999963139
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.8950881275923166e-07,
+      "operating_point_score": 0.008740699486476617
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9799710512161255,
+      "operating_point_score": 0.9999990971760724
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.6541802949632256e-07,
+      "operating_point_score": 0.003730792362343882
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.6455021472647786e-06,
+      "operating_point_score": 0.07623621569515367
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.6768827038049494e-07,
+      "operating_point_score": 0.003781801116969202
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.040983452886394e-08,
+      "operating_point_score": 0.00113988600539826
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "GLIDE",
+      "raw_fake_probability": 3.6559993077389663e-07,
+      "operating_point_score": 0.008208580598761872
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.149399496280239e-07,
+      "operating_point_score": 0.013729991190494327
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.2876746041001752e-05,
+      "operating_point_score": 0.22571242615149653
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.937248488407931e-07,
+      "operating_point_score": 0.01326259572022306
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.093510514418085e-08,
+      "operating_point_score": 0.0006998243190628179
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.2439460988389328e-05,
+      "operating_point_score": 0.21973156928191773
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.8134559392929077,
+      "operating_point_score": 0.999989870184487
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.6355934323873953e-08,
+      "operating_point_score": 0.0005962945500138016
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.007540746591985226,
+      "operating_point_score": 0.9942198473124182
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.751001976430416e-05,
+      "operating_point_score": 0.6370000853979719
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.0012313994811847806,
+      "operating_point_score": 0.9654111004044003
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.49729835987091064,
+      "operating_point_score": 0.9999553488728448
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9991480112075806,
+      "operating_point_score": 0.9999999623328658
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.0006642348598688841,
+      "operating_point_score": 0.9376832940610663
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.544026145301359e-08,
+      "operating_point_score": 0.000575589669225901
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9976404905319214,
+      "operating_point_score": 0.9999998955264973
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.039365895092487335,
+      "operating_point_score": 0.9989232161814692
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.751561846205732e-07,
+      "operating_point_score": 0.010642200363490721
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.00019481983326841146,
+      "operating_point_score": 0.8151989722629721
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.9939143669489567e-07,
+      "operating_point_score": 0.004493576220097158
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.573123639303958e-06,
+      "operating_point_score": 0.14635198797146334
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.9999867677688599,
+      "operating_point_score": 0.9999999994154827
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.295668011242924e-08,
+      "operating_point_score": 0.0005194274609929707
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.664335406801001e-08,
+      "operating_point_score": 0.0010548067754510124
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9917603135108948,
+      "operating_point_score": 0.9999996330031419
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.0037446431815624237,
+      "operating_point_score": 0.9883843205343927
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.10710126906633377,
+      "operating_point_score": 0.9996318657504701
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.766455953766126e-06,
+      "operating_point_score": 0.13283364069779316
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.0005960469716228545,
+      "operating_point_score": 0.9310414476598807
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.999998927116394,
+      "operating_point_score": 0.9999999999526072
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.002398513490334153,
+      "operating_point_score": 0.9819587465206552
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 8.647753566037863e-05,
+      "operating_point_score": 0.6619180914977456
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00011501221160870045,
+      "operating_point_score": 0.7225279289105172
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.7738096858010977e-06,
+      "operating_point_score": 0.03860564533595501
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.317463219165802,
+      "operating_point_score": 0.9999050379800545
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9998347759246826,
+      "operating_point_score": 0.9999999927003231
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.1139358068467118e-05,
+      "operating_point_score": 0.3236693127459313
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.67264440987492e-07,
+      "operating_point_score": 0.021427915330864845
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.863873123715166e-05,
+      "operating_point_score": 0.3933317118496079
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.0983064764077426e-07,
+      "operating_point_score": 0.009192535940541934
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.270027483878948e-07,
+      "operating_point_score": 0.013995552486541944
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.6421854525106028e-06,
+      "operating_point_score": 0.03584361882923906
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.579060958713853e-08,
+      "operating_point_score": 0.0008095782458473029
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9999958276748657,
+      "operating_point_score": 0.9999999998156943
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.149687929886568e-07,
+      "operating_point_score": 0.004842934537725606
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.7902382498723455e-05,
+      "operating_point_score": 0.38713349537865877
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.060655207169475e-07,
+      "operating_point_score": 0.01573257744711537
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.8419613329333515e-08,
+      "operating_point_score": 0.0006429546065005388
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.88923928337681e-07,
+      "operating_point_score": 0.006498210073074321
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.946062445640564,
+      "operating_point_score": 0.9999974815757235
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.8663938641548157,
+      "operating_point_score": 0.9999931881257733
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00010719490092014894,
+      "operating_point_score": 0.7081959580287744
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0011147477198392153,
+      "operating_point_score": 0.9619250968233954
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9997521042823792,
+      "operating_point_score": 0.9999999890469459
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.160256710543763e-06,
+      "operating_point_score": 0.0667660553747726
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9971876740455627,
+      "operating_point_score": 0.999999875420311
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999997615814209,
+      "operating_point_score": 0.9999999999894682
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.685267984867096,
+      "operating_point_score": 0.9999797124215352
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.9998946189880371,
+      "operating_point_score": 0.9999999953444962
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 7.367370562860742e-05,
+      "operating_point_score": 0.625181968604902
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.923691688749841e-08,
+      "operating_point_score": 0.000661432744158858
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 8.458366096419923e-07,
+      "operating_point_score": 0.018788450029412828
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00041777390288189054,
+      "operating_point_score": 0.9044122583052537
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 1.6423828128608875e-05,
+      "operating_point_score": 0.27103694756961655
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00012541378964670002,
+      "operating_point_score": 0.7395491298542697
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.04667489975690842,
+      "operating_point_score": 0.9990985855380914
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.007846497930586338,
+      "operating_point_score": 0.9944455309787065
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.9892326593399048,
+      "operating_point_score": 0.999999519195701
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.000939454126637429,
+      "operating_point_score": 0.9551318561448838
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 9.985068027162924e-05,
+      "operating_point_score": 0.69331391805285
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.3509952623280697e-05,
+      "operating_point_score": 0.2342122328882245
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9958147406578064,
+      "operating_point_score": 0.9999998143468651
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999961853027344,
+      "operating_point_score": 0.9999999998314921
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.670878972021455e-07,
+      "operating_point_score": 0.017069072404775034
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.2305664515442913e-07,
+      "operating_point_score": 0.005024226683038458
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.103289962311464e-08,
+      "operating_point_score": 0.0013797672977961858
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0054191043600440025,
+      "operating_point_score": 0.9919579934397554
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 4.5650631363969296e-07,
+      "operating_point_score": 0.01022876663681009
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.0003121113695669919,
+      "operating_point_score": 0.876051063253478
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 1.781446553650312e-05,
+      "operating_point_score": 0.2873910613935171
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.2358667684538887e-08,
+      "operating_point_score": 0.0009580044165096939
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.031865958291746e-08,
+      "operating_point_score": 0.0006858884455149361
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.1974721019214485e-05,
+      "operating_point_score": 0.21327309217282994
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.07021503895521164,
+      "operating_point_score": 0.9994154024944457
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.612862539943308e-06,
+      "operating_point_score": 0.09455333401711376
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999442100524902,
+      "operating_point_score": 0.9999999975354439
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.10737880479428e-08,
+      "operating_point_score": 0.00047684467054671237
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.3977887647342868e-06,
+      "operating_point_score": 0.030672840094349084
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "Midjourney",
+      "raw_fake_probability": 9.356146620120853e-06,
+      "operating_point_score": 0.17478682452645822
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.011191741563379765,
+      "operating_point_score": 0.996112402422489
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00026010879082605243,
+      "operating_point_score": 0.8548604535791055
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.1556912745145382e-06,
+      "operating_point_score": 0.06667603321945167
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0009479866130277514,
+      "operating_point_score": 0.9555180973574177
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.6304332613945007,
+      "operating_point_score": 0.9999741058859406
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9943010807037354,
+      "operating_point_score": 0.9999997468178817
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.7833752036094666,
+      "operating_point_score": 0.9999877850530422
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 1.0,
+      "operating_point_score": 1.0
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.033196449564457e-08,
+      "operating_point_score": 0.0006861892313795736
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.2106881917570718e-06,
+      "operating_point_score": 0.06775931898599205
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 8.120432903524488e-05,
+      "operating_point_score": 0.6476971906056631
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.633352380598808e-08,
+      "operating_point_score": 0.0005957878213130621
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.9997773766517639,
+      "operating_point_score": 0.9999999901638318
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9999967813491821,
+      "operating_point_score": 0.9999999998578215
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.8907754421234131,
+      "operating_point_score": 0.9999945836309085
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999998807907104,
+      "operating_point_score": 0.9999999999947342
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.505072916392237e-05,
+      "operating_point_score": 0.3618855738232464
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.0036118049174547195,
+      "operating_point_score": 0.9879606653646911
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.003366492222994566,
+      "operating_point_score": 0.9870915573458957
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.621412585947837e-08,
+      "operating_point_score": 0.0010451102243365243
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.6454755780159758e-08,
+      "operating_point_score": 0.0003723669757797799
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.0006236705812625587,
+      "operating_point_score": 0.9338955566354754
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9891926646232605,
+      "operating_point_score": 0.9999995173902678
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.4270828362205066e-05,
+      "operating_point_score": 0.35461413666705255
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.348778699953982e-07,
+      "operating_point_score": 0.011963800846478523
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.40331947803497314,
+      "operating_point_score": 0.9999346534253862
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.000620961538515985,
+      "operating_point_score": 0.9336261391660334
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.0019373621325939894,
+      "operating_point_score": 0.9777498324834523
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "Midjourney",
+      "raw_fake_probability": 2.9602935683215037e-05,
+      "operating_point_score": 0.4012608292158947
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "GLIDE",
+      "raw_fake_probability": 2.558952587605745e-07,
+      "operating_point_score": 0.00575963811059631
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 8.324102509504883e-07,
+      "operating_point_score": 0.01849572808810415
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.5502329015789655e-08,
+      "operating_point_score": 0.0010290298446399674
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "SD15",
+      "raw_fake_probability": 6.571222456841497e-06,
+      "operating_point_score": 0.12949727121035534
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.9789914606226375e-06,
+      "operating_point_score": 0.06317843830381299
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999997615814209,
+      "operating_point_score": 0.9999999999894682
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.8786004147841595e-05,
+      "operating_point_score": 0.2983878476952886
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.999985933303833,
+      "operating_point_score": 0.9999999993786208
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.6041077799400227e-07,
+      "operating_point_score": 0.003618268801475009
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.98758465051651,
+      "operating_point_score": 0.999999444680505
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999978542327881,
+      "operating_point_score": 0.9999999999052145
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.0147932029176445e-08,
+      "operating_point_score": 0.001133970483605614
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.5695156455039978,
+      "operating_point_score": 0.9999666115886426
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.0535837563784298e-07,
+      "operating_point_score": 0.00462742763384378
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.08651129901409149,
+      "operating_point_score": 0.9995337848649442
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.3270914852619171,
+      "operating_point_score": 0.9999091330683
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.8012936115264893,
+      "operating_point_score": 0.9999890459697504
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 9.840371058089659e-05,
+      "operating_point_score": 0.6902010478845461
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.38739141821861267,
+      "operating_point_score": 0.9999301508238779
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.990155950210465e-07,
+      "operating_point_score": 0.01776689866273428
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.5118989671900636e-07,
+      "operating_point_score": 0.007887593185904415
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.9999903440475464,
+      "operating_point_score": 0.9999999995734619
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.6239314721010487e-08,
+      "operating_point_score": 0.0005936576352359985
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.145217412267812e-06,
+      "operating_point_score": 0.12212734089763494
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.0006523740012198687,
+      "operating_point_score": 0.9366214111672477
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9962751865386963,
+      "operating_point_score": 0.9999998348480577
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9737146496772766,
+      "operating_point_score": 0.9999988075502386
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9343041777610779,
+      "operating_point_score": 0.9999968939627756
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999980926513672,
+      "operating_point_score": 0.9999999999157463
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0023190793581306934,
+      "operating_point_score": 0.9813508558596432
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.9998787641525269,
+      "operating_point_score": 0.9999999946439793
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.901854127747356e-07,
+      "operating_point_score": 0.0219245539781044
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.257704742689384e-07,
+      "operating_point_score": 0.011762488544067053
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.026630718261003494,
+      "operating_point_score": 0.998388045896557
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999949932098389,
+      "operating_point_score": 0.9999999997788331
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.693776413158048e-06,
+      "operating_point_score": 0.13159460331056994
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.338226972322445e-06,
+      "operating_point_score": 0.08942732206752244
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.8960931301116943,
+      "operating_point_score": 0.999994877907309
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 1.9442379652900854e-06,
+      "operating_point_score": 0.04215852042528978
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "Wukong",
+      "raw_fake_probability": 7.734898099442944e-05,
+      "operating_point_score": 0.6365189942100832
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9998809099197388,
+      "operating_point_score": 0.9999999947387874
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.954575393232517e-07,
+      "operating_point_score": 0.006644181709567492
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.204583182674469e-08,
+      "operating_point_score": 0.0004988285061378845
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.00023840733047109097,
+      "operating_point_score": 0.8437107916550065
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.808593522895535e-07,
+      "operating_point_score": 0.01737018914114692
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.49613298769691e-06,
+      "operating_point_score": 0.09238167135900541
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 5.183510438655503e-06,
+      "operating_point_score": 0.10502194815310137
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.014871907680572e-08,
+      "operating_point_score": 0.0006820465628203436
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.995042660193576e-08,
+      "operating_point_score": 0.002257587469409847
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999599456787109,
+      "operating_point_score": 0.9999999982306029
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 9.006992513604928e-06,
+      "operating_point_score": 0.16936879984219763
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9904409646987915,
+      "operating_point_score": 0.999999573672027
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.1575290272958227e-06,
+      "operating_point_score": 0.02553524252139132
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.6791308727069918e-08,
+      "operating_point_score": 0.0006061387857398099
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 5.991078211309286e-08,
+      "operating_point_score": 0.0013544340082199127
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.0071619548834860325,
+      "operating_point_score": 0.9939136903210855
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9999990463256836,
+      "operating_point_score": 0.9999999999578733
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.78137087864161e-07,
+      "operating_point_score": 0.008487680259497485
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.2552001749099873e-07,
+      "operating_point_score": 0.0028334932669770783
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.941531166949062e-07,
+      "operating_point_score": 0.004376039637559097
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00017330667469650507,
+      "operating_point_score": 0.7969142041778987
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.27334123849868774,
+      "operating_point_score": 0.999882582480059
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.7442510486253013e-07,
+      "operating_point_score": 0.0061741291886752685
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.969975750806043e-06,
+      "operating_point_score": 0.08246221440142397
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.002031979849562049,
+      "operating_point_score": 0.978765864443219
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9999996423721313,
+      "operating_point_score": 0.9999999999842024
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 4.3582407016629077e-08,
+      "operating_point_score": 0.0009856538273831014
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999998807907104,
+      "operating_point_score": 0.9999999999947342
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.05863451212644577,
+      "operating_point_score": 0.9992913111319841
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.4599719836260192e-05,
+      "operating_point_score": 0.3577006787857448
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 5.218882142798975e-05,
+      "operating_point_score": 0.5416043246942879
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.9989449381828308,
+      "operating_point_score": 0.9999999533453561
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.918348940283977e-08,
+      "operating_point_score": 0.0006602248412367326
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 4.057158093928592e-06,
+      "operating_point_score": 0.08412079139959999
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.0003548077365849167,
+      "operating_point_score": 0.8893199427001043
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.004424683749675751,
+      "operating_point_score": 0.990158637953863
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.977484534014366e-07,
+      "operating_point_score": 0.01335127484867463
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.124385467539014e-08,
+      "operating_point_score": 0.00048069098354288373
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.2468908866812853e-07,
+      "operating_point_score": 0.005060810486687323
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9978481531143188,
+      "operating_point_score": 0.9999999047411334
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.00011329141852911562,
+      "operating_point_score": 0.7194952335615923
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 1.0,
+      "operating_point_score": 1.0
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 2.845683013674716e-07,
+      "operating_point_score": 0.006400874354695091
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999911785125732,
+      "operating_point_score": 0.9999999996103235
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.874068627534143e-08,
+      "operating_point_score": 0.0006502137168238939
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.0124856746406294e-05,
+      "operating_point_score": 0.31299771941764054
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999998807907104,
+      "operating_point_score": 0.9999999999947342
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.4485883070847194e-07,
+      "operating_point_score": 0.00326862144308949
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.00011560033453861251,
+      "operating_point_score": 0.7235494479499756
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9996370077133179,
+      "operating_point_score": 0.9999999839596585
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.9999985694885254,
+      "operating_point_score": 0.9999999999368097
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.332615986233577e-05,
+      "operating_point_score": 0.3455814570415037
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.554517770178791e-07,
+      "operating_point_score": 0.01241827020383484
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0002605148474685848,
+      "operating_point_score": 0.8550539381733108
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.9658851417480037e-05,
+      "operating_point_score": 0.4017142981309032
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "SD15",
+      "raw_fake_probability": 2.230313293694053e-05,
+      "operating_point_score": 0.33550999813809274
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0006199681083671749,
+      "operating_point_score": 0.9335267905968957
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.8841664086721721e-06,
+      "operating_point_score": 0.04090922439647841
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.5501352548599243,
+      "operating_point_score": 0.9999638793681416
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.00012791863991878927,
+      "operating_point_score": 0.7433406740052236
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.9859597682952881,
+      "operating_point_score": 0.999999370967114
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.03965777903795242,
+      "operating_point_score": 0.9989314573354459
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 8.345731998815609e-07,
+      "operating_point_score": 0.01854289657695559
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999957084655762,
+      "operating_point_score": 0.9999999998104285
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 8.150657959049568e-05,
+      "operating_point_score": 0.6485445460513027
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 1.3532647358260874e-07,
+      "operating_point_score": 0.003054188470177691
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.042211178690195084,
+      "operating_point_score": 0.9989986964648205
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.6940707509056665e-06,
+      "operating_point_score": 0.11418517759471804
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.1133487731740388e-07,
+      "operating_point_score": 0.0025140824298211105
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.644905407578335e-06,
+      "operating_point_score": 0.056493397442193456
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.631789513747208e-05,
+      "operating_point_score": 0.4512130633714869
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.0006374160293489695,
+      "operating_point_score": 0.935229556355935
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0002734868903644383,
+      "operating_point_score": 0.8609747581572835
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.050365593284368515,
+      "operating_point_score": 0.9991678157975508
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.044461259880336e-05,
+      "operating_point_score": 0.19123261295557978
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.6421424150466919,
+      "operating_point_score": 0.9999753834763305
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.753941953415051e-05,
+      "operating_point_score": 0.3840314203752803
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 7.214735524030402e-05,
+      "operating_point_score": 0.6202631334592843
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.13212162256240845,
+      "operating_point_score": 0.9997099201815796
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.8521919830382103e-06,
+      "operating_point_score": 0.06065237241709745
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.0005194152472540736,
+      "operating_point_score": 0.9216591049016594
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 4.072319370607147e-08,
+      "operating_point_score": 0.0009210498012925266
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.0831728281555115e-07,
+      "operating_point_score": 0.006931364314389804
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.973323879970849e-08,
+      "operating_point_score": 0.0013504256149114069
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.0002724799560382962,
+      "operating_point_score": 0.8605325300652739
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.421647074399516e-05,
+      "operating_point_score": 0.5510518318607951
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.663936811586609e-06,
+      "operating_point_score": 0.056876776136419435
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 9.082744441002433e-07,
+      "operating_point_score": 0.020147431194236964
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.2414539557757962e-08,
+      "operating_point_score": 0.0005071669826852604
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 1.0,
+      "operating_point_score": 1.0
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.9931571060283204e-08,
+      "operating_point_score": 0.00045101094548851274
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.3896187068858126e-08,
+      "operating_point_score": 0.0012186246454416573
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.284146205511206e-08,
+      "operating_point_score": 0.0005168218362427404
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.167771984000865e-06,
+      "operating_point_score": 0.025755384038411655
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.281131455423747e-08,
+      "operating_point_score": 0.000742237055011049
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.8970256476791292e-08,
+      "operating_point_score": 0.0004292676874500281
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.6688689186139527e-07,
+      "operating_point_score": 0.0037637959940610144
+    },
+    {
+      "truth": 0,
+      "predicted": 1,
+      "generator": "Real",
+      "raw_fake_probability": 0.004663986619561911,
+      "operating_point_score": 0.9906610925306908
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 1.4350417814057437e-06,
+      "operating_point_score": 0.03146459363989959
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.0008767177350819111,
+      "operating_point_score": 0.9520721768169744
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.74140293296432e-08,
+      "operating_point_score": 0.00039406654034829583
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.027652499236865e-07,
+      "operating_point_score": 0.004569262608440461
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.3407944506034255e-05,
+      "operating_point_score": 0.5473316976780874
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "VQDM",
+      "raw_fake_probability": 0.9999997615814209,
+      "operating_point_score": 0.9999999999894682
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 8.134522795444354e-05,
+      "operating_point_score": 0.6480927066356058
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 5.488226452143863e-05,
+      "operating_point_score": 0.5540696413128708
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999994039535522,
+      "operating_point_score": 0.9999999999736706
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9990242719650269,
+      "operating_point_score": 0.9999999568569079
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "BigGAN",
+      "raw_fake_probability": 0.15074698626995087,
+      "operating_point_score": 0.9997512065522327
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "ADM",
+      "raw_fake_probability": 0.7084043025970459,
+      "operating_point_score": 0.9999818176267785
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.01035187765955925,
+      "operating_point_score": 0.9957947670625924
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Wukong",
+      "raw_fake_probability": 0.04598373547196388,
+      "operating_point_score": 0.9990843863763621
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 3.881771419855795e-07,
+      "operating_point_score": 0.008711076680695208
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.3719209164264612e-06,
+      "operating_point_score": 0.0301222982655176
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 1.0261145462209242e-06,
+      "operating_point_score": 0.02270203254770012
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "VQDM",
+      "raw_fake_probability": 7.107319834176451e-05,
+      "operating_point_score": 0.6167234338326406
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "GLIDE",
+      "raw_fake_probability": 0.9999997615814209,
+      "operating_point_score": 0.9999999999894682
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9989656209945679,
+      "operating_point_score": 0.9999999542608934
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "Midjourney",
+      "raw_fake_probability": 0.9737953543663025,
+      "operating_point_score": 0.9999988113099706
+    },
+    {
+      "truth": 1,
+      "predicted": 1,
+      "generator": "SD15",
+      "raw_fake_probability": 0.9999997615814209,
+      "operating_point_score": 0.9999999999894682
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 6.636936177528696e-06,
+      "operating_point_score": 0.13062312364633877
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.631766619742848e-06,
+      "operating_point_score": 0.05622854082295449
+    },
+    {
+      "truth": 1,
+      "predicted": 0,
+      "generator": "ADM",
+      "raw_fake_probability": 2.944830335138704e-08,
+      "operating_point_score": 0.0006662117974764998
+    },
+    {
+      "truth": 0,
+      "predicted": 0,
+      "generator": "Real",
+      "raw_fake_probability": 2.3480023259025984e-08,
+      "operating_point_score": 0.0005312625516566941
+    }
+  ],
+  "limitations": "Public Tiny-GenImage validation shard; not the private bounty benchmark. Calibration was selected from a separate public report and is not re-fit here.",
+  "dataset_sha256": "d2a637c2d1cf5aa4d576fedf27cf34a461a764cd5e3fe291214f02ee61011e69",
+  "model_sha256": "f368050f9ff804b59ab6610ba5c30393054f32a9b407f0e505089022fbee48b4",
+  "selection": {
+    "seed": 20260813,
+    "max_per_class": 200,
+    "algorithm": "Python random.Random shuffle per class, then prefix"
+  }
+}

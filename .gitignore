@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+.pi/
+.pi-glla/
+__pycache__/
+*.py[cod]
+public/models/*.onnx
+!public/models/model-metadata.json
+*.log

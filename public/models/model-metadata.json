@@ -1,0 +1,38 @@
+{
+  "model": "Sentry ConvNeXt Small fake5m epoch 15",
+  "source": "https://huggingface.co/InfImagine/Sentry_image_models",
+  "source_revision": "6410dbb09d42187e25af1cca371fac25b1ea8263",
+  "source_file": "convnext_small_4xb256_fake5m-lr4e-4/epoch_15.pth",
+  "source_sha256": "881567eae26008aae030e869c75d4d56b774d7e4e69d5b196496044b10357649",
+  "filename": "sentry-convnext-small.onnx",
+  "sha256": "f368050f9ff804b59ab6610ba5c30393054f32a9b407f0e505089022fbee48b4",
+  "bytes": 197976412,
+  "onnx_opset": 18,
+  "precision": "FP32",
+  "classes": {
+    "0": "fake",
+    "1": "real"
+  },
+  "input": {
+    "name": "input",
+    "shape": [
+      "batch",
+      3,
+      224,
+      224
+    ],
+    "dtype": "float32"
+  },
+  "output": {
+    "name": "logits",
+    "shape": [
+      "batch",
+      2
+    ]
+  },
+  "license": "Apache-2.0 (per source model card; preserve THIRD_PARTY_NOTICES)",
+  "parity": {
+    "pytorch_vs_onnx_max_abs_logit_error": 1.6689301e-06
+  },
+  "quantization_note": "An experimental static INT8 conversion was rejected: it preserved synthetic-tensor labels but changed real-image logits materially. The reproducible release intentionally deploys FP32."
+}

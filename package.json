@@ -1,0 +1,36 @@
+{
+  "name": "local-ai-image-detector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prebuild": "node scripts/verify-model.mjs --optional",
+    "build": "tsc -p tsconfig.json --noEmit && vite build && node scripts/postbuild.mjs && node scripts/audit-dist.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "eslint . --max-warnings 0",
+    "verify:model": "node scripts/verify-model.mjs",
+    "verify:dist": "node scripts/audit-dist.mjs",
+    "smoke:extension": "node scripts/smoke-extension.mjs",
+    "prerelease": "npm run verify:model && npm run smoke:extension",
+    "release": "npm run build && node scripts/release.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.21.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/chrome": "0.0.312",
+    "@types/yazl": "3.3.0",
+    "eslint": "9.39.5",
+    "playwright-core": "1.58.2",
+    "typescript": "5.8.2",
+    "typescript-eslint": "8.26.0",
+    "vite": "6.4.3",
+    "vitest": "3.2.7",
+    "yazl": "3.3.1"
+  }
+}
